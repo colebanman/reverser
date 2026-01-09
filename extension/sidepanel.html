@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: sans-serif; padding: 15px; background: #f8f9fa; color: #333; }
+    .status-card { background: white; border-radius: 8px; padding: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 15px; }
+    .status-row { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 13px; }
+    .status-label { color: #666; }
+    .status-value { font-weight: bold; }
+    .tag { padding: 2px 6px; border-radius: 4px; font-size: 11px; text-transform: uppercase; }
+    .tag-green { background: #e6f4ea; color: #1e7e34; }
+    .tag-red { background: #fce8e6; color: #d93025; }
+    .tag-blue { background: #e8f0fe; color: #1967d2; }
+    h2 { font-size: 16px; margin-top: 0; }
+    button { width: 100%; padding: 10px; border: none; border-radius: 4px; background: #1a73e8; color: white; cursor: pointer; font-weight: bold; }
+    button:hover { background: #1557b0; }
+    button:disabled { background: #ccc; cursor: not-allowed; }
+    .log { font-family: monospace; font-size: 11px; background: #202124; color: #f1f3f4; padding: 10px; border-radius: 4px; height: 150px; overflow-y: auto; }
+    .log-entry { margin-bottom: 4px; border-bottom: 1px solid #3c4043; padding-bottom: 2px; }
+  </style>
+</head>
+<body>
+  <h2>Reverser CDP Bridge</h2>
+  
+  <div class="status-card">
+    <div class="status-row">
+      <span class="status-label">Native Host:</span>
+      <span id="host-status" class="tag tag-red">Disconnected</span>
+    </div>
+    <div class="status-row">
+      <span class="status-label">Active Tab:</span>
+      <span id="tab-id" class="status-value">-</span>
+    </div>
+    <div class="status-row">
+      <span class="status-label">CDP Session:</span>
+      <span id="session-status" class="tag tag-red">Inactive</span>
+    </div>
+  </div>
+
+  <button id="reconnect">Reconnect Native Host</button>
+  
+  <h3>Activity Log</h3>
+  <div id="log" class="log"></div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "com.reverser.cdp",
+  "description": "Reverser CDP Bridge - Native Messaging Host",
+  "path": "E:\\reverser\\extension\\native-host.bat",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://ogfafkckhkapmkchnjjjhnhdbfidkpob/"
+  ]
+}

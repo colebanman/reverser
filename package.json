@@ -1,0 +1,23 @@
+{
+  "name": "reverser",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "ai": "^5.0.117",
+    "axios": "^1.13.2",
+    "chrome-launcher": "^1.2.1",
+    "chrome-remote-interface": "^0.33.3",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "ws": "^8.18.3",
+    "zod": "^3.25.76"
+  }
+}
